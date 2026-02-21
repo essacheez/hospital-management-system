@@ -1,0 +1,36 @@
+.signup-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #282c34; /* Dark background color, adjust as needed */
+}
+
+h1, p {
+  color: white;
+  font-size: 32px; /* Increase font size */
+  margin-bottom: 20px; /* Add space between h1 and p */
+}
+
+.button-container {
+  display: flex;
+  flex-direction: row; /* Align buttons in a row */
+  gap: 10px; /* Space between buttons */
+  margin-top: 20px;
+}
+
+.signup-button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #4caf50;
+  color: white;
+  border: 2px solid #1db954;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.signup-button:hover {
+  background-color: #45a049;
+}

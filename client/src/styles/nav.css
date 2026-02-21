@@ -1,0 +1,36 @@
+.navbar {
+    background-color: #1DB954;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+
+.navbar button {
+    background-color: #2C2C2E;
+    color: white;
+    padding: 8px 16px;
+    margin-left: 0px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.navbar button:hover {
+    background-color: #1ED760;
+}
+
+
+
